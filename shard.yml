@@ -1,0 +1,10 @@
+name: ara3650
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Borders & Territories Route Planner — plans a route over border stretches from your own distance and pace: moving time, stops and overall pace (no external map or navigation) (ARA 3650, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3650:
+    main: src/main.cr
